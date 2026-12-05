@@ -1118,3 +1118,641 @@ footer {
 
 
 /* footer end */
+
+
+/* адаптив */
+
+body {
+    overflow-x: hidden;
+}
+
+.aboutus,
+.catalog,
+.digits-block,
+.faq,
+.request-dlyacalmara {
+    overflow: hidden;
+}
+
+
+@media (max-width: 1320px) {
+    .container {
+        max-width: 100%;
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    header {
+        width: 100%;
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .table1 {
+        width: 100%;
+    }
+
+    .table1 small {
+        width: 100%;
+    }
+
+    .table4 {
+        padding-right: 40px;
+    }
+
+    .line {
+        flex: 1;
+    }
+
+    .faq {
+        gap: 120px;
+    }
+
+    .question {
+        width: 100%;
+    }
+
+    .request-form {
+        width: 100%;
+    }
+
+    .jellyfish1,
+    .jellyfish2,
+    .jellyfish3,
+    .jellyfish4,
+    .jellyfish5,
+    .anglerfish,
+    .squid1,
+    .squid2 {
+        opacity: 0.5;
+        pointer-events: none;
+    }
+
+    .jellyfish1 { top: 40px; left: auto; right: -60px; width: 160px; }
+    .jellyfish2 { top: 300px; right: auto; left: -50px; width: 140px; }
+    .jellyfish3 { top: 120px; left: auto; right: -70px; width: 150px; }
+    .jellyfish4 { top: 20px; right: auto; left: -60px; width: 180px; }
+    .jellyfish5 { top: 10px; left: auto; right: -60px; width: 150px; }
+    .anglerfish { bottom: 40px; right: 40px; width: 140px; }
+    .squid1 { bottom: 20px; right: 10px; width: 180px; }
+    .squid2 { top: 40px; left: 10px; width: 180px; }
+}
+
+
+@media (max-width: 1100px) {
+    h1 {
+        font-size: 48px;
+    }
+
+    .banner-text p {
+        font-size: 20px;
+    }
+
+    .banner-text {
+        align-items: flex-start;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    .textlink {
+        font-size: 15px;
+    }
+
+    .btn3 {
+        font-size: 14px;
+        padding: 14px 24px;
+    }
+
+    .table123 {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .table23 {
+        flex-direction: row;
+        gap: 24px;
+    }
+
+    .table2 {
+        flex: 1;
+        padding: 32px;
+    }
+
+    .table45 {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .table4,
+    .table5 {
+        padding: 32px;
+    }
+
+    .digits {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .digit,
+    .digit:first-child,
+    .digit:last-child {
+        padding: 24px 40px;
+    }
+
+    .digit:nth-child(2) {
+        border-right: none;
+    }
+
+    .stage2 {
+        gap: 24px;
+    }
+
+    .faq {
+        gap: 60px;
+    }
+
+    .faq-title {
+        position: static;
+        flex-shrink: 0;
+    }
+
+    .request {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .foot1 {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .f1 {
+        width: 100%;
+    }
+
+    .jellyfish1 { width: 120px; right: -50px; }
+    .jellyfish2 { width: 100px; left: -40px; }
+    .jellyfish3 { width: 110px; right: -55px; }
+    .jellyfish4 { width: 130px; left: -50px; }
+    .jellyfish5 { width: 110px; right: -50px; }
+    .anglerfish { width: 100px; right: 20px; bottom: 30px; }
+    .squid1 { width: 130px; right: 0; bottom: 10px; }
+    .squid2 { width: 130px; left: 0; top: 20px; }
+}
+
+@media (max-width: 860px) {
+    .title {
+        margin-top: 100px;
+        font-size: 30px;
+    }
+
+    .background {
+        padding-bottom: 100px;
+    }
+
+    header {
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-top: 12px;
+        padding: 12px 16px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+        padding-top: 12px;
+        border-top: 1px solid #eaf3f333;
+    }
+
+    .btn3 {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+
+    .banner-block,
+    .banner-block video {
+        height: 700px;
+    }
+
+    .banner {
+        padding: 24px;
+        bottom: 24px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .banner-text p {
+        font-size: 17px;
+    }
+
+    .banner-text p br {
+        display: none;
+    }
+
+    .aboutus {
+        gap: 48px;
+    }
+
+    .table1 {
+        padding: 28px 22px;
+        gap: 28px;
+    }
+
+    .table1 p {
+        font-size: 19px;
+    }
+
+    .table23 {
+        flex-direction: column;
+    }
+
+    .table2 h3,
+    .table4 h4,
+    .table5 h4 {
+        font-size: 20px;
+    }
+
+    .filter {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .filter label {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .catalog-cards {
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .catalog-card {
+        width: calc(50% - 10px);
+        max-width: 340px;
+    }
+
+    .catalogimg {
+        height: auto;
+    }
+
+    .catalogimg img {
+        width: 100%;
+        display: block;
+    }
+
+    .catalog-text {
+        height: auto;
+        min-height: 240px;
+    }
+
+    .catalog-text a {
+        opacity: 1;
+        padding-top: 8px;
+    }
+
+    .catalog-text h3 {
+        font-size: 20px;
+    }
+
+    .catalog-text span {
+        font-size: 20px;
+    }
+
+    .digits-block {
+        gap: 48px;
+    }
+
+    .digit h3 {
+        font-size: 32px;
+    }
+
+    .stage {
+        gap: 48px;
+    }
+
+    .stage1 {
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .num {
+        width: 64px;
+        height: 64px;
+    }
+
+    .num h3 {
+        font-size: 24px;
+    }
+
+    .line {
+        display: none;
+    }
+
+    .stage2 {
+        flex-direction: column;
+        gap: 24px;
+        align-items: flex-start;
+    }
+
+    .st br {
+        display: none;
+    }
+
+    .st h3 {
+        font-size: 24px;
+    }
+
+    .faq {
+        flex-direction: column;
+        gap: 40px;
+        padding-top: 100px;
+    }
+
+    .faq-title br {
+        display: none;
+    }
+
+    summary {
+        font-size: 19px;
+    }
+
+    .question {
+        padding: 20px 0;
+    }
+
+    .request-dlyacalmara {
+        padding-top: 100px;
+    }
+
+    .request {
+        padding: 32px 24px;
+        gap: 32px;
+    }
+
+    .request-left p {
+        font-size: 18px;
+    }
+
+    .request-left p br {
+        display: none;
+    }
+
+    .title-request br {
+        display: none;
+    }
+
+    .footer {
+        padding: 60px 0;
+        gap: 40px;
+    }
+
+    .foot1 {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .f1 p {
+        font-size: 20px;
+    }
+
+    .f2 h3 {
+        font-size: 18px;
+    }
+
+    .foot2 {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .jellyfish1 { width: 90px; right: -40px; opacity: 0.3; }
+    .jellyfish2 { width: 80px; left: -35px; opacity: 0.3; }
+    .jellyfish3 { width: 90px; right: -45px; opacity: 0.3; }
+    .jellyfish4 { width: 100px; left: -40px; opacity: 0.3; }
+    .jellyfish5 { width: 90px; right: -40px; opacity: 0.3; }
+    .anglerfish { width: 70px; right: 10px; bottom: 20px; opacity: 0.3; }
+    .squid1 { width: 100px; right: 0; bottom: 10px; opacity: 0.3; }
+    .squid2 { width: 100px; left: 0; top: 10px; opacity: 0.3; }
+}
+
+
+@media (max-width: 560px) {
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    header {
+        padding: 10px 16px;
+        gap: 12px;
+    }
+
+    .img {
+        width: 150px;
+        height: 38px;
+    }
+
+    .textlink {
+        font-size: 13px;
+    }
+
+    .btn3 {
+        font-size: 12px;
+        padding: 10px 14px;
+    }
+
+    .banner-block,
+    .banner-block video {
+        height: 620px;
+    }
+
+    .banner {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .banner-text p {
+        font-size: 14px;
+    }
+
+    .btns {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .btn1,
+    .btn2 {
+        width: 100%;
+        text-align: center;
+        font-size: 14px;
+        padding: 14px 20px;
+        height: 48px;
+    }
+
+    .title {
+        font-size: 24px;
+        margin-top: 80px;
+    }
+
+    .background {
+        padding-bottom: 80px;
+    }
+
+    .aboutus {
+        gap: 32px;
+    }
+
+    .table1,
+    .table2,
+    .table4,
+    .table5 {
+        padding: 22px 18px;
+    }
+
+    .table1 p {
+        font-size: 16px;
+    }
+
+    .table2 h3,
+    .table4 h4,
+    .table5 h4 {
+        font-size: 18px;
+    }
+
+    .table2 p,
+    .table4 p,
+    .table5 p {
+        font-size: 14px;
+    }
+
+    .catalog-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .catalog-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .filter label {
+        font-size: 13px;
+        padding: 7px 12px;
+    }
+
+    .digits {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .digit,
+    .digit:first-child,
+    .digit:last-child {
+        padding: 20px;
+        border-right: none;
+        border-bottom: 1px solid #8FA8AD;
+        width: 100%;
+    }
+
+    .digit:last-child {
+        border-bottom: none;
+    }
+
+    .digit h3 {
+        font-size: 28px;
+    }
+
+    .digit p {
+        font-size: 14px;
+    }
+
+    .num {
+        width: 52px;
+        height: 52px;
+    }
+
+    .num h3 {
+        font-size: 20px;
+    }
+
+    .st h3 {
+        font-size: 20px;
+    }
+
+    .st p {
+        font-size: 14px;
+    }
+
+    summary {
+        font-size: 16px;
+        padding-right: 28px;
+    }
+
+    .question p {
+        font-size: 14px;
+    }
+
+    .request {
+        padding: 24px 16px;
+    }
+
+    .request-left p {
+        font-size: 15px;
+    }
+
+    .request-form {
+        gap: 18px;
+    }
+
+    .input-request {
+        padding: 13px;
+        font-size: 13px;
+    }
+
+    .check span {
+        font-size: 13px;
+    }
+
+    .footer {
+        padding: 50px 0;
+        gap: 30px;
+    }
+
+    .f1 p {
+        font-size: 16px;
+    }
+
+    .f2 h3 {
+        font-size: 16px;
+    }
+
+    .f2 a,
+    .f2 p {
+        font-size: 14px;
+    }
+
+    .foot2 p {
+        font-size: 13px;
+    }
+
+    .jellyfish1 { width: 70px; right: -35px; opacity: 0.2; top: 20px; }
+    .jellyfish2 { width: 60px; left: -30px; opacity: 0.2; top: 260px; }
+    .jellyfish3 { width: 70px; right: -35px; opacity: 0.2; }
+    .jellyfish4 { width: 80px; left: -35px; opacity: 0.2; }
+    .jellyfish5 { width: 70px; right: -35px; opacity: 0.2; }
+    .anglerfish { width: 55px; right: 0; bottom: 10px; opacity: 0.2; }
+    .squid1 { width: 70px; right: 0; bottom: 10px; opacity: 0.2; }
+    .squid2 { width: 70px; left: 0; top: 10px; opacity: 0.2; }
+}
